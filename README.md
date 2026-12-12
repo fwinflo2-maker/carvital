@@ -6,7 +6,7 @@ CARVITAL sert au diagnostic et au suivi de la santé des véhicules, auto et mot
 
 ## Ce que fait CARVITAL
 
-- Connexion au véhicule par un câble OBD-II USB
+- Connexion au véhicule par un câble J2534 (OBD-II vers USB)
 - Lecture du VIN et fiche du véhicule (marque, modèle, année, moteur, kilométrage)
 - Scan des calculateurs (ECU) et lecture des codes défaut, avec effacement sur confirmation
 - Données en direct des capteurs, en courbes, avec enregistrement
@@ -17,7 +17,7 @@ CARVITAL sert au diagnostic et au suivi de la santé des véhicules, auto et mot
 
 La première version est une application desktop en Python (interface PySide6). Les bibliothèques proposées sont décrites dans [conception/bibliotheques-desktop.md](conception/bibliotheques-desktop.md).
 
-Le choix du câble est encore ouvert : l'ELM327 n'est pas retenu, la puce STN non plus. Voir [conception/01-connexion.md](conception/01-connexion.md).
+Les câbles retenus sont des câbles J2534 (pass-thru) : prise OBD-II 16 broches côté véhicule, USB côté PC. Voir [conception/01-connexion.md](conception/01-connexion.md).
 
 ## Organisation du dépôt
 
