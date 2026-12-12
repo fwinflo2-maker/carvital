@@ -11,7 +11,7 @@
 - cantools : décodage des trames avec des fichiers DBC
 
 ## Interface
-- PySide6 (Qt) : interface desktop
+- PyQt6 : interface desktop (choix de Florent, 12/12/2026 ; licence GPL v3 ou commerciale à vérifier avant la vente)
 - pyqtgraph : courbes des données en temps réel
 
 ## Données et synchro hors ligne
