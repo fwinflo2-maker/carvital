@@ -3,8 +3,9 @@
 À valider avec Florent. Version desktop en premier.
 
 ## Communication avec le véhicule
-- pyserial : liaison série avec le câble OBD-II USB-C
-- python-OBD (obd) : commandes OBD-II standard (PID, DTC mode 03/07/0A, VIN mode 09)
+- pywin32 / winreg : liste des câbles J2534 installés dans le registre Windows
+- ctypes (inclus dans Python) : accès à la DLL J2534 du câble
+- modes OBD-II standard (PID, DTC, VIN) codés dans CARVITAL (python-OBD retiré : il ne parle que l'ELM327)
 - python-can : lecture et envoi des trames CAN brutes (pont CAN)
 - can-isotp + udsoncan : dialogue UDS avec chaque calculateur (scan de tous les ECU, codes défaut constructeur)
 - cantools : décodage des trames avec des fichiers DBC
